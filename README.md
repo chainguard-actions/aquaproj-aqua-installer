@@ -18,6 +18,7 @@ Hardened by [Chainguard](https://www.chainguard.dev) from the upstream action at
 | v4.1.1 | [`v4.1.1`](https://github.com/chainguard-actions/aquaproj-aqua-installer/tree/v4.1.1) | [`611554c`](https://github.com/aquaproj/aqua-installer/commit/611554c6f0137ba41c8dd15aca8bee82504ea461) | [`HARDENING.md`](https://github.com/chainguard-actions/aquaproj-aqua-installer/blob/v4.1.1/HARDENING.md) |
 | v4.1.2 | [`v4.1.2`](https://github.com/chainguard-actions/aquaproj-aqua-installer/tree/v4.1.2) | [`b8be739`](https://github.com/aquaproj/aqua-installer/commit/b8be739961814ee66b9e0d505f4d5de0d2eff047) | [`HARDENING.md`](https://github.com/chainguard-actions/aquaproj-aqua-installer/blob/v4.1.2/HARDENING.md) |
 | v4.2.0 | [`v4.2.0`](https://github.com/chainguard-actions/aquaproj-aqua-installer/tree/v4.2.0) | [`c4b4103`](https://github.com/aquaproj/aqua-installer/commit/c4b4103e24fc1a5271e45efb5e80190c7871362a) | [`HARDENING.md`](https://github.com/chainguard-actions/aquaproj-aqua-installer/blob/v4.2.0/HARDENING.md) |
+| v4.2.1 | [`v4.2.1`](https://github.com/chainguard-actions/aquaproj-aqua-installer/tree/v4.2.1) | [`966f802`](https://github.com/aquaproj/aqua-installer/commit/966f80266c2191b1b85ff936343ebb7b6d5b9ac1) | [`HARDENING.md`](https://github.com/chainguard-actions/aquaproj-aqua-installer/blob/v4.2.1/HARDENING.md) |
 
 ## Privacy
 
